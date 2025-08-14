@@ -1,0 +1,11 @@
+.datePicker-fullWidth {
+  width: 100%;
+}
+
+.datePicker-fullWidth .react-datepicker-wrapper {
+  width: 100%;
+}
+
+.datePicker-fullWidth .react-datepicker__input-container {
+  width: 100%;
+}
